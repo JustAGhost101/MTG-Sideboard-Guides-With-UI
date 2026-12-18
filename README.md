@@ -1,5 +1,7 @@
 # MTG Sideboard Guide Builder
 
+## Svg generation based from https://github.com/sepro/MtG-Sideboard-Guides
+
 ## Run the app
 
 1. Open this repository folder.
@@ -18,7 +20,8 @@ Click **Add matchup** to create a tab. Click a tab to return to its saved card a
 
 ### Stasis
 
-![Stasis sideboard guide example](./exampes/Stasisexample.png)
+![Stasis sideboard guide example](./exampes/Stasis_guide.svg)
 
-[Open the Stasis guide SVG](./exampes/Stasis_guide.svg).
+[Open the Stasis guide SVG](./exampes/Stasis_guide.svg) · [View the PNG preview](./exampes/Stasisexample.png).
+
 
