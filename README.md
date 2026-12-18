@@ -20,8 +20,11 @@ Click **Add matchup** to create a tab. Click a tab to return to its saved card a
 
 ### Stasis
 
-![Stasis sideboard guide example](./exampes/Stasis_guide.svg)
+![Stasis sideboard guide SVG](./exampes/Stasis_guide.svg)
+
+![Stasis sideboard guide PNG preview](./exampes/Stasisexample.png)
 
 [Open the Stasis guide SVG](./exampes/Stasis_guide.svg) · [View the PNG preview](./exampes/Stasisexample.png).
+
 
 
